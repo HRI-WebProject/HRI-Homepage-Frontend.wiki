@@ -10,9 +10,8 @@
 <br>
 
 ## 게시판
-- `[GET] /board/notice/{id}` : 소식 조회
-- `[GET] /board/activity/{id}`: 활동 내역 조회
-- `[GET] /board/{boardType}/page/{page}` : 게시글 페이지별 조회
+- `[GET] /board/{boardType}/page/{page}` : 게시글 페이지별 조회  
+- ~~`[GET] /board/{boardType}/{id}` : 소식, 활동 내용 조회~~  
 
 <br>
 
