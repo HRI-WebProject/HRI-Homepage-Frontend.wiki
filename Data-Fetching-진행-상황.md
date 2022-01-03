@@ -16,8 +16,7 @@
 <br>
 
 ## 관리자 메뉴
-- `[POST] /admin/sign-up` : 관리자 회원가입
-- `[POST] /login` : 관리자 로그인
+- ~~`[POST] /login` : 관리자 로그인~~  
 - `[POST] /admin/board` : 게시글 등록
 - `[PUT] /admin/board/{boardType}/{id}` : 게시글 수정
 - `[DELETE] /admin/board/{boardType}/{id}` : 게시글 삭제
