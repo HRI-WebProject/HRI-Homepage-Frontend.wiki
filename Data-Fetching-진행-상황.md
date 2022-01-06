@@ -20,18 +20,18 @@
 - `[POST] /admin/board` : 게시글 등록
 - `[PUT] /admin/board/{boardType}/{id}` : 게시글 수정
 - `[DELETE] /admin/board/{boardType}/{id}` : 게시글 삭제
-- `[POST] /admin/members` : 구성원 등록
+- ~~`[POST] /admin/members` : 구성원 등록~~  
 - `[PUT] /admin/members/{id}` : 구성원 수정
 - `[DELETE] /admin/members/{id}` : 구성원 삭제
-- `[POST] /admin/projects` : 현재 진행 프로젝트 등록
+- ~~`[POST] /admin/projects` : 현재 진행 프로젝트 등록~~  
 - `[PUT] /admin/projects/{id}` : 현재 진행 프로젝트 수정
 - `[DELETE] /admin/projects/{id}` : 현재 진행 프로젝트 삭제
 - `[POST] /admin/publications` : 학술지, 학술대회, 특허, 도서 소개 등록
 - `[PUT] /admin/publications/{id}` : 학술지, 학술대회, 특허, 도서 소개 수정
 - `[DELETE] /admin/publications/{id}` : 학술지, 학술대회, 특허, 도서 소개 삭제
-- `[POST] /admin/professors` : 교수 소개 등록
-- `[PUT] /admin/professors/{id}` : 교수 소개 수정
-- `[DELETE] /admin/professors/{id}` : 교수 삭제
+- ~~`[POST] /admin/professors` : 교수 소개 등록~~  
+- ~~`[PUT] /admin/professors/{id}` : 교수 소개 수정~~  
+- ~~`[DELETE] /admin/professors/{id}` : 교수 삭제~~  
 - `[POST] /admin/researchArea` : 연구분야 등록
 - `[PUT] /admin/researchArea/{id}` : 연구분야 수정
 - `[DELETE] /admin/researchArea/{id}` : 연구분야 삭제
